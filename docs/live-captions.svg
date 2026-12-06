@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Live captioning engine, from microphone to OBS overlay</title>
+<desc id="d">Microphone, VAD segmenter, front-end, ASR passes, commit and guards, OBS overlay. Measured: words appear 1 to 2.5 seconds after they are spoken; compute takes 0.15 to 0.28 seconds per second of audio on an RTX 2060; captions on non-speech sounds fall from 95.5 percent to 15.6 percent with the engine guards.</desc>
+<style>
+  :root{--surface:#ffffff;--panel:#f5f6f7;--line:#e3e5e8;--ink:#191919;--ink2:#666666;--accent:#257de0;--accent-soft:#e6f0fc;--ctx:#8c8c8c;--arrow:#9aa0a6}
+  @media (prefers-color-scheme: dark){:root{--surface:#191919;--panel:#242424;--line:#353535;--ink:#efefef;--ink2:#9c9c9c;--accent:#338ced;--accent-soft:#1c2f47;--ctx:#7d7d7d;--arrow:#707070}}
+  .bg{fill:var(--surface);stroke:var(--line);stroke-width:1}
+  .t{fill:var(--ink)} .s{fill:var(--ink2)}
+  .h{font-size:14px;font-weight:600} .lane{font-size:11px;font-weight:600;letter-spacing:.08em}
+  .chip{fill:var(--panel);stroke:var(--line);stroke-width:1}
+  .chipk{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.25}
+  .ct{font-size:13px;font-weight:600;text-anchor:middle} .d{font-size:11.5px;text-anchor:middle}
+  .grid{stroke:var(--line);stroke-width:1} .arrow{stroke:var(--arrow);stroke-width:1.5;fill:none}
+  .ah{fill:var(--arrow)} .acc{fill:var(--accent)} .ctx{fill:var(--ctx)} .ring{stroke:var(--surface);stroke-width:2}
+  .lab{font-size:12px;text-anchor:end} .labk{font-size:12px;font-weight:600;text-anchor:end}
+  .val{font-size:11.5px;font-weight:600} .tick{font-size:11px;text-anchor:middle} .leg{font-size:11.5px}
+  .big{font-size:25px;font-weight:600} .cap{font-size:11.5px}
+</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M0 0 8 4 0 8z"/></marker></defs>
+<rect class="bg" x="0.5" y="0.5" width="899" height="299" rx="10"/>
+<rect class="acc" x="24" y="22" width="3" height="11" rx="1.5"/><text class="s lane" x="34" y="32">LIVE CAPTIONING ENGINE</text>
+<rect class="chip" x="11.0" y="46" width="128" height="40" rx="8"/><text class="t ct" x="75.0" y="71">Microphone</text>
+<text class="s d" x="75.0" y="110">16 kHz mono stream</text>
+<line class="arrow" x1="142.0" y1="66" x2="157.0" y2="66" marker-end="url(#a)"/>
+<rect class="chip" x="161.0" y="46" width="128" height="40" rx="8"/><text class="t ct" x="225.0" y="71">VAD segmenter</text>
+<text class="s d" x="225.0" y="110">Silero VAD, hysteresis</text><text class="s d" x="225.0" y="127">Soft cut at a pause</text><text class="s d" x="225.0" y="144">Hard cut carries over</text>
+<line class="arrow" x1="292.0" y1="66" x2="307.0" y2="66" marker-end="url(#a)"/>
+<rect class="chip" x="311.0" y="46" width="128" height="40" rx="8"/><text class="t ct" x="375.0" y="71">Front-end</text>
+<text class="s d" x="375.0" y="110">70 Hz high-pass</text><text class="s d" x="375.0" y="127">Gain to −22 dBFS</text><text class="s d" x="375.0" y="144">per utterance</text>
+<line class="arrow" x1="442.0" y1="66" x2="457.0" y2="66" marker-end="url(#a)"/>
+<rect class="chip" x="461.0" y="46" width="128" height="40" rx="8"/><text class="t ct" x="525.0" y="71">ASR passes</text>
+<text class="s d" x="525.0" y="110">First pass at 2.4 s</text><text class="s d" x="525.0" y="127">then every 1.0 s</text><text class="s d" x="525.0" y="144">Final pass at the cut</text>
+<line class="arrow" x1="592.0" y1="66" x2="607.0" y2="66" marker-end="url(#a)"/>
+<rect class="chip" x="611.0" y="46" width="128" height="40" rx="8"/><text class="t ct" x="675.0" y="71">Commit + guards</text>
+<text class="s d" x="675.0" y="110">LocalAgreement-2:</text><text class="s d" x="675.0" y="127">shown words are final</text><text class="s d" x="675.0" y="144">Loop, non-speech checks</text>
+<line class="arrow" x1="742.0" y1="66" x2="757.0" y2="66" marker-end="url(#a)"/>
+<rect class="chip" x="761.0" y="46" width="128" height="40" rx="8"/><text class="t ct" x="825.0" y="71">OBS overlay</text>
+<text class="s d" x="825.0" y="110">Local WebSocket</text><text class="s d" x="825.0" y="127">Browser source</text><text class="s d" x="825.0" y="144">Word-by-word reveal</text>
+<line class="grid" x1="24" y1="184" x2="876" y2="184"/>
+<text class="t big" x="24.0" y="232">1–2.5 s</text><text class="s cap" x="24.0" y="256">from a spoken word to the word on screen</text><text class="s cap" x="24.0" y="273">(6–11 s before streaming passes)</text>
+<text class="t big" x="308.0" y="232">0.15–0.28 s</text><text class="s cap" x="308.0" y="256">of compute per second of audio</text><text class="s cap" x="308.0" y="273">on an RTX 2060 (6 GB)</text>
+<text class="t big" x="592.0" y="232">95.5% → 15.6%</text><text class="s cap" x="592.0" y="256">non-speech sounds that produce a caption:</text><text class="s cap" x="592.0" y="273">raw model, then engine guards</text>
+</svg>

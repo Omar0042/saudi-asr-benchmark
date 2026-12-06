@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 576" width="900" height="576" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Character accuracy on 1,340 Saudi YouTube sentences</title>
+<desc id="d">Dot plot. Open models run in this project against the published outputs of other systems, all scored with the same normaliser. Qwen3.5-Omni-Plus 92.6; Qwen3-ASR-Flash 92.2; Jury of open models (5 transcripts, 2 judges) 91.8; Google Chirp 3 91.6; Cohere + NAMAA adapter + anti-deletion rescoring 91.3; Cohere + NAMAA adapter, beam 5 90.6; Azure Speech 90.6; Qwen3-ASR-1.7B 90.2; Deepgram Nova-3 90.2; Cohere Transcribe Arabic, live-engine recipe 89.9; Gemini 3.0 Flash 89.9; NVIDIA NeMo 88.8; Audar-ASR-V1-Turbo + loop-gated re-decode 88.4; Meta OmniASR-3B 88.4; Whisper large-v3 85.6; ElevenLabs Scribe v2 76.9; GPT-4o-transcribe 70.7</desc>
+<style>
+  :root{--surface:#ffffff;--panel:#f5f6f7;--line:#e3e5e8;--ink:#191919;--ink2:#666666;--accent:#257de0;--accent-soft:#e6f0fc;--ctx:#8c8c8c;--arrow:#9aa0a6}
+  @media (prefers-color-scheme: dark){:root{--surface:#191919;--panel:#242424;--line:#353535;--ink:#efefef;--ink2:#9c9c9c;--accent:#338ced;--accent-soft:#1c2f47;--ctx:#7d7d7d;--arrow:#707070}}
+  .bg{fill:var(--surface);stroke:var(--line);stroke-width:1}
+  .t{fill:var(--ink)} .s{fill:var(--ink2)}
+  .h{font-size:14px;font-weight:600} .lane{font-size:11px;font-weight:600;letter-spacing:.08em}
+  .chip{fill:var(--panel);stroke:var(--line);stroke-width:1}
+  .chipk{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.25}
+  .ct{font-size:13px;font-weight:600;text-anchor:middle} .d{font-size:11.5px;text-anchor:middle}
+  .grid{stroke:var(--line);stroke-width:1} .arrow{stroke:var(--arrow);stroke-width:1.5;fill:none}
+  .ah{fill:var(--arrow)} .acc{fill:var(--accent)} .ctx{fill:var(--ctx)} .ring{stroke:var(--surface);stroke-width:2}
+  .lab{font-size:12px;text-anchor:end} .labk{font-size:12px;font-weight:600;text-anchor:end}
+  .val{font-size:11.5px;font-weight:600} .tick{font-size:11px;text-anchor:middle} .leg{font-size:11.5px}
+  .big{font-size:25px;font-weight:600} .cap{font-size:11.5px}
+</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M0 0 8 4 0 8z"/></marker></defs>
+<rect class="bg" x="0.5" y="0.5" width="899" height="575" rx="10"/>
+<text class="t h" x="24" y="34">Saudi YouTube speech: open models run here against published system outputs</text>
+<text class="s cap" x="24" y="54">Character accuracy after normalisation, 1,340 sentences (2.5 h) from GigaSpeechBench. Higher is better.</text>
+<circle class="acc" cx="30" cy="80" r="5"/><text class="t leg" x="42" y="84">Open models run in this project</text>
+<circle class="ctx" cx="262" cy="80" r="5"/><text class="t leg" x="274" y="84">Published benchmark outputs, re-scored with the same normaliser</text>
+<line class="grid" x1="372.0" y1="104" x2="372.0" y2="516"/><text class="s tick" x="372.0" y="536">70</text>
+<line class="grid" x1="457.6" y1="104" x2="457.6" y2="516"/><text class="s tick" x="457.6" y="536">75</text>
+<line class="grid" x1="543.2" y1="104" x2="543.2" y2="516"/><text class="s tick" x="543.2" y="536">80</text>
+<line class="grid" x1="628.8" y1="104" x2="628.8" y2="516"/><text class="s tick" x="628.8" y="536">85</text>
+<line class="grid" x1="714.4" y1="104" x2="714.4" y2="516"/><text class="s tick" x="714.4" y="536">90</text>
+<line class="grid" x1="800.0" y1="104" x2="800.0" y2="516"/><text class="s tick" x="800.0" y="536">95</text>
+<text class="t lab" x="356" y="122">Qwen3.5-Omni-Plus</text><circle class="ctx ring" cx="758.9" cy="118" r="6"/>
+<text class="t lab" x="356" y="146">Qwen3-ASR-Flash</text><circle class="ctx ring" cx="752.1" cy="142" r="6"/>
+<text class="t labk" x="356" y="170">Jury of open models (5 transcripts, 2 judges)</text><circle class="acc ring" cx="745.2" cy="166" r="6"/><text class="t val" x="757.2" y="170">91.8</text>
+<text class="t lab" x="356" y="194">Google Chirp 3</text><circle class="ctx ring" cx="741.8" cy="190" r="6"/>
+<text class="t labk" x="356" y="218">Cohere + NAMAA adapter + anti-deletion rescoring</text><circle class="acc ring" cx="736.7" cy="214" r="6"/><text class="t val" x="748.7" y="218">91.3</text>
+<text class="t labk" x="356" y="242">Cohere + NAMAA adapter, beam 5</text><circle class="acc ring" cx="724.7" cy="238" r="6"/><text class="t val" x="736.7" y="242">90.6</text>
+<text class="t lab" x="356" y="266">Azure Speech</text><circle class="ctx ring" cx="724.7" cy="262" r="6"/>
+<text class="t labk" x="356" y="290">Qwen3-ASR-1.7B</text><circle class="acc ring" cx="717.8" cy="286" r="6"/><text class="t val" x="729.8" y="290">90.2</text>
+<text class="t lab" x="356" y="314">Deepgram Nova-3</text><circle class="ctx ring" cx="717.8" cy="310" r="6"/>
+<text class="t labk" x="356" y="338">Cohere Transcribe Arabic, live-engine recipe</text><circle class="acc ring" cx="712.7" cy="334" r="6"/><text class="t val" x="724.7" y="338">89.9</text>
+<text class="t lab" x="356" y="362">Gemini 3.0 Flash</text><circle class="ctx ring" cx="712.7" cy="358" r="6"/>
+<text class="t lab" x="356" y="386">NVIDIA NeMo</text><circle class="ctx ring" cx="693.9" cy="382" r="6"/>
+<text class="t labk" x="356" y="410">Audar-ASR-V1-Turbo + loop-gated re-decode</text><circle class="acc ring" cx="687.0" cy="406" r="6"/><text class="t val" x="699.0" y="410">88.4</text>
+<text class="t lab" x="356" y="434">Meta OmniASR-3B</text><circle class="ctx ring" cx="687.0" cy="430" r="6"/>
+<text class="t lab" x="356" y="458">Whisper large-v3</text><circle class="ctx ring" cx="639.1" cy="454" r="6"/>
+<text class="t lab" x="356" y="482">ElevenLabs Scribe v2</text><circle class="ctx ring" cx="490.1" cy="478" r="6"/>
+<text class="t lab" x="356" y="506">GPT-4o-transcribe</text><circle class="ctx ring" cx="384.0" cy="502" r="6"/>
+<text class="s tick" x="586.0" y="558">Character accuracy (%)</text>
+</svg>

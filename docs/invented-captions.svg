@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="900" height="284" role="img" aria-labelledby="t d" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Captions invented on non-speech sounds</title>
+<desc id="d">Bar chart, share of non-speech clips that produce a caption. Model on its own: 95.5%; With the engine&#x27;s guards: 15.6%; Guards + two-model veto: 0.8%</desc>
+<style>
+  :root{--surface:#ffffff;--panel:#f5f6f7;--line:#e3e5e8;--ink:#191919;--ink2:#666666;--accent:#257de0;--accent-soft:#e6f0fc;--ctx:#8c8c8c;--arrow:#9aa0a6}
+  @media (prefers-color-scheme: dark){:root{--surface:#191919;--panel:#242424;--line:#353535;--ink:#efefef;--ink2:#9c9c9c;--accent:#338ced;--accent-soft:#1c2f47;--ctx:#7d7d7d;--arrow:#707070}}
+  .bg{fill:var(--surface);stroke:var(--line);stroke-width:1}
+  .t{fill:var(--ink)} .s{fill:var(--ink2)}
+  .h{font-size:14px;font-weight:600} .lane{font-size:11px;font-weight:600;letter-spacing:.08em}
+  .chip{fill:var(--panel);stroke:var(--line);stroke-width:1}
+  .chipk{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.25}
+  .ct{font-size:13px;font-weight:600;text-anchor:middle} .d{font-size:11.5px;text-anchor:middle}
+  .grid{stroke:var(--line);stroke-width:1} .arrow{stroke:var(--arrow);stroke-width:1.5;fill:none}
+  .ah{fill:var(--arrow)} .acc{fill:var(--accent)} .ctx{fill:var(--ctx)} .ring{stroke:var(--surface);stroke-width:2}
+  .lab{font-size:12px;text-anchor:end} .labk{font-size:12px;font-weight:600;text-anchor:end}
+  .val{font-size:11.5px;font-weight:600} .tick{font-size:11px;text-anchor:middle} .leg{font-size:11.5px}
+  .big{font-size:25px;font-weight:600} .cap{font-size:11.5px}
+
+  .ln{stroke-width:2;fill:none;stroke-linecap:round} .lna{stroke:var(--accent)} .lnc{stroke:var(--ctx)}
+  .zero{stroke:var(--ink2);stroke-width:1.25} .l{font-size:12px;text-anchor:start} .lk{font-size:12px;font-weight:600;text-anchor:start}
+  .sub{font-size:11px} .colh{font-size:12px;font-weight:600;text-anchor:middle} .bar{fill:var(--accent)}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="899" height="283" rx="10"/>
+<text class="t h" x="24" y="34">Captions invented when nobody is speaking</text>
+<text class="s cap" x="24" y="54">Share of non-speech clips (ESC-50 sounds that trigger the VAD) that still produce a caption. Lower is better.</text>
+<line class="grid" x1="300.0" y1="100" x2="300.0" y2="222"/><text class="s tick" x="300.0" y="240">0%</text>
+<line class="grid" x1="425.0" y1="100" x2="425.0" y2="222"/><text class="s tick" x="425.0" y="240">25%</text>
+<line class="grid" x1="550.0" y1="100" x2="550.0" y2="222"/><text class="s tick" x="550.0" y="240">50%</text>
+<line class="grid" x1="675.0" y1="100" x2="675.0" y2="222"/><text class="s tick" x="675.0" y="240">75%</text>
+<line class="grid" x1="800.0" y1="100" x2="800.0" y2="222"/><text class="s tick" x="800.0" y="240">100%</text>
+<text class="t lab" x="284" y="125.0">Model on its own</text><path class="bar" d="M300 112h473.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-473.5z"/><text class="t val" x="787.5" y="125.0">95.5%</text>
+<text class="t lab" x="284" y="165.0">With the engine's guards</text><path class="bar" d="M300 152h74.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-74.0z"/><text class="t val" x="388.0" y="165.0">15.6%</text>
+<text class="t lab" x="284" y="205.0">Guards + two-model veto</text><path class="bar" d="M300 192h2.0a2.0 2.0 0 0 1 2.0 2.0v14.0a2.0 2.0 0 0 1 -2.0 2.0h-2.0z"/><text class="t val" x="314.0" y="205.0">0.8%</text>
+<text class="s cap" x="24" y="266">The veto step is measured on 122 held-out clips and costs 1.3% of real speech segments.</text>
+</svg>
